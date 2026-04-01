@@ -1,0 +1,57 @@
+# ==============================================
+# STM32 + Keil MDK 编译产物忽略规则
+# ==============================================
+
+# 1. 编译输出目录（你工程里的 Listings 和 Objects）
+Listings/
+Objects/
+DebugConfig/
+STM32Project-有注释版/
+
+# 2. Keil 生成的临时文件与中间文件
+*.bak
+*.crf
+*.d
+*.dep
+*.elf
+*.htm
+*.i
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+*.orig
+*.sct
+*.axf
+
+# 3. Keil 项目个人配置文件（仅保留 .uvprojx 项目文件）
+*.uvopt*
+*.uvguix*
+
+# 4. 调试与烧录文件（避免提交二进制，需要时重新编译）
+*.hex
+*.bin
+
+# ==============================================
+# 系统与编辑器临时文件
+# ==============================================
+
+# Windows 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode 编辑器配置
+.vscode/
+*.code-workspace
+
+# 其他编辑器临时文件
+*~
+*.swp
+*.swo
